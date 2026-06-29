@@ -1,72 +1,88 @@
-<!OCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
-  <hea>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="with=evice-with, initial-scale=1.0" />
-    <title>Passwor Strength Checker</title>
-    <link rel="stylesheet" href="style.css" />
-  </hea>
-  <boy>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Password Strength Checker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
 
-    <iv class="car">
+  <div class="card">
 
-      <iv class="heaer">
-        <iv class="lock-icon">🔐</iv>
-        <h1>Passwor Strength Checker</h1>
-        <p class="subtitle">Type a passwor to see how strong it is</p>
-      </iv>
+    <div class="header">
+      <div class="lock-icon">🔐</div>
+      <h1>Password Strength Checker</h1>
+      <p class="subtitle">Type a password to see how strong it is</p>
+    </div>
 
-      <iv class="input-group">
-        <label for="passworInput">Your Passwor</label>
-        <iv class="input-wrapper">
-          <input
-            type="passwor"
-            i="passworInput"
-            placeholer="Enter a passwor..."
-            autocomplete="new-passwor"
-          />
-          <button i="toggleBtn" class="toggle-btn" title="Show/hie passwor">
-            👁️
-          </button>
-        </iv>
-      </iv>
+    <div class="input-group">
+      <label for="passwordInput">Your Password</label>
 
-      <!-- Strength bar -->
-      <iv class="strength-section">
-        <iv class="strength-bar-track">
-          <iv class="strength-bar-fill" i="strengthBar"></iv>
-        </iv>
-        <span class="strength-label" i="strengthLabel">—</span>
-      </iv>
+      <div class="input-wrapper">
+        <input
+          type="password"
+          id="passwordInput"
+          placeholder="Enter a password..."
+          autocomplete="new-password"
+        />
 
-      <!-- Checklist of rules -->
-      <ul class="checklist" i="checklist">
-        <li i="rule-length">
-          <span class="check-icon">○</span>
-          At least 8 characters
-        </li>
-        <li i="rule-uppercase">
-          <span class="check-icon">○</span>
-          One uppercase letter (A–Z)
-        </li>
-        <li i="rule-lowercase">
-          <span class="check-icon">○</span>
-          One lowercase letter (a–z)
-        </li>
-        <li i="rule-number">
-          <span class="check-icon">○</span>
-          One number (0–9)
-        </li>
-        <li i="rule-special">
-          <span class="check-icon">○</span>
-          One special character (!@#$…)
-        </li>
-      </ul>
+        <button
+          id="toggleBtn"
+          class="toggle-btn"
+          title="Show / Hide Password"
+        >
+          👁️
+        </button>
+      </div>
+    </div>
 
-      <p class="tip" i="tipText">Start typing to check your passwor.</p>
+    <!-- Strength Bar -->
+    <div class="strength-section">
+      <div class="strength-bar-track">
+        <div class="strength-bar-fill" id="strengthBar"></div>
+      </div>
 
-    </iv>
+      <span class="strength-label" id="strengthLabel">—</span>
+    </div>
 
-    <script src="script.js"></script>
-  </boy>
+    <!-- Password Rules -->
+    <ul class="checklist" id="checklist">
+
+      <li id="rule-length">
+        <span class="check-icon">○</span>
+        At least 8 characters
+      </li>
+
+      <li id="rule-uppercase">
+        <span class="check-icon">○</span>
+        One uppercase letter (A–Z)
+      </li>
+
+      <li id="rule-lowercase">
+        <span class="check-icon">○</span>
+        One lowercase letter (a–z)
+      </li>
+
+      <li id="rule-number">
+        <span class="check-icon">○</span>
+        One number (0–9)
+      </li>
+
+      <li id="rule-special">
+        <span class="check-icon">○</span>
+        One special character (!@#$%^&*)
+      </li>
+
+    </ul>
+
+    <p class="tip" id="tipText">
+      Start typing to check your password.
+    </p>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
 </html>
